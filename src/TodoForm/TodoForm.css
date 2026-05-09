@@ -1,0 +1,97 @@
+form {
+ width: 90%;
+ max-width: 300px;
+ background-color: #1d7644;
+ padding: 33px 40px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ border-radius: 10px;
+}
+
+label {
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: #fcf51d;
+    margin-bottom: 26px;
+}
+
+textarea {
+ background-color: #F9FBFC;
+ border: 2px solid #fdfdfc;
+ border-radius: 5px;
+ box-shadow: 0px 5px 50px rgba(32, 35, 41, 0.25);
+ color: #1E1E1F;
+ font-size: 16px;
+ text-align: center;
+ padding: 12px;
+ height: 76px;
+ width: calc(100% - 15px);   
+}
+
+textarea::placeholder {
+    color: #7b7878;
+    font-family: 'Montserrat';
+    font-weight: 400;
+}
+
+textarea:focus{
+    outline-color: #f4d002;
+}
+
+.todoForm-buttonContainer {
+    margin-top: 24px;       /* más espacio arriba */
+    display: flex;
+    justify-content: center; /* centrado en lugar de space-between */
+    align-items: center;
+    width: 100%;
+    gap: 16px;               /* espacio entre botones */
+}
+
+.todoForm-button {
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 120px;
+    height: 44px;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Montserrat';
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.todoForm-button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.todoForm-button:active {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.todoForm-button--cancel {
+    background-color: #e53935;
+    color: #ffffff;
+    border: 2px solid #ef9a9a;
+    margin-right: 0;
+}
+
+.todoForm-button--cancel:hover {
+    background-color: #c62828;
+}
+
+.todoForm-button--add {
+    background-color: #1e88e5;
+    color: #ffffff;
+    box-shadow: 0px 4px 15px rgba(30, 136, 229, 0.45);
+}
+
+.todoForm-button--add:hover {
+    background-color: #1565c0;
+}
