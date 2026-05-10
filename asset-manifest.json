@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/camilorc1129-canana/curso-react-intro-tasky/static/css/main.f855e080.css",
-    "main.js": "/camilorc1129-canana/curso-react-intro-tasky/static/js/main.a9e766ec.js",
-    "static/media/imgnewtask.png": "/camilorc1129-canana/curso-react-intro-tasky/static/media/imgnewtask.47271c3674e1efb6eb88.png",
-    "static/media/taskbrain.png": "/camilorc1129-canana/curso-react-intro-tasky/static/media/taskbrain.3c0ad2f60c616f5d2c0a.png",
-    "static/media/fondo web site.jpg": "/camilorc1129-canana/curso-react-intro-tasky/static/media/fondo web site.b38caff6513ccb0bbab1.jpg",
-    "index.html": "/camilorc1129-canana/curso-react-intro-tasky/index.html",
-    "static/media/delete.svg": "/camilorc1129-canana/curso-react-intro-tasky/static/media/delete.7018c4465589031bd51c8efbe21df9ca.svg",
-    "static/media/check.svg": "/camilorc1129-canana/curso-react-intro-tasky/static/media/check.e9a948bba52a34123d2ed7aeda0ea495.svg",
-    "main.f855e080.css.map": "/camilorc1129-canana/curso-react-intro-tasky/static/css/main.f855e080.css.map",
-    "main.a9e766ec.js.map": "/camilorc1129-canana/curso-react-intro-tasky/static/js/main.a9e766ec.js.map"
+    "main.css": "/curso-react-intro-tasky/static/css/main.4426ed68.css",
+    "main.js": "/curso-react-intro-tasky/static/js/main.860b7f84.js",
+    "static/media/imgnewtask.png": "/curso-react-intro-tasky/static/media/imgnewtask.47271c3674e1efb6eb88.png",
+    "static/media/taskbrain.png": "/curso-react-intro-tasky/static/media/taskbrain.3c0ad2f60c616f5d2c0a.png",
+    "static/media/fondo web site.jpg": "/curso-react-intro-tasky/static/media/fondo web site.b38caff6513ccb0bbab1.jpg",
+    "index.html": "/curso-react-intro-tasky/index.html",
+    "static/media/delete.svg": "/curso-react-intro-tasky/static/media/delete.7018c4465589031bd51c8efbe21df9ca.svg",
+    "static/media/check.svg": "/curso-react-intro-tasky/static/media/check.e9a948bba52a34123d2ed7aeda0ea495.svg",
+    "main.4426ed68.css.map": "/curso-react-intro-tasky/static/css/main.4426ed68.css.map",
+    "main.860b7f84.js.map": "/curso-react-intro-tasky/static/js/main.860b7f84.js.map"
   },
   "entrypoints": [
-    "static/css/main.f855e080.css",
-    "static/js/main.a9e766ec.js"
+    "static/css/main.4426ed68.css",
+    "static/js/main.860b7f84.js"
   ]
 }
